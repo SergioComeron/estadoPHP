@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pruebas Warp</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .info {
+            background-color: #e8f4fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .success {
+            color: #28a745;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Pruebas Warp</h1>
+        <div class="info">
+            <p class="success">✅ Directorio web creado exitosamente!</p>
+            <p><strong>Ruta del servidor:</strong> /opt/homebrew/var/www/pruebaswarp</p>
+            <p><strong>URL de acceso:</strong> <a href="http://localhost/pruebaswarp">http://localhost/pruebaswarp</a></p>
+            <p><strong>Fecha de creación:</strong> <?php echo date('Y-m-d H:i:s'); ?></p>
+        </div>
+        
+        <h2>Información del sistema</h2>
+        <ul>
+            <li><strong>Servidor:</strong> Apache (Homebrew)</li>
+            <li><strong>PHP:</strong> Disponible</li>
+            <li><strong>Puerto:</strong> 80</li>
+        </ul>
+        
+        <h2>Archivos de prueba</h2>
+        <p>Puedes subir tus archivos HTML, PHP, CSS y JS a este directorio para probarlos.</p>
+    </div>
+</body>
+</html>
